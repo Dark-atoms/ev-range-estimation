@@ -1,0 +1,25 @@
+predictor,range,r,slope,intercept,mse_y_on_x,mse_x_on_y
+Battery Capacity,City - Cold Weather,0.8930,4.0904,40.3145,1712.0612,81.5986
+Battery Capacity,Highway - Cold Weather,0.8672,3.2559,6.3697,1408.4995,99.9119
+Battery Capacity,Combined - Cold Weather,0.8771,3.6859,20.1723,1640.5714,92.9075
+Battery Capacity,City - Mild Weather,0.8496,5.8392,70.2583,5292.3758,112.0454
+Battery Capacity,Highway - Mild Weather,0.8469,4.1652,7.2477,2755.2247,113.9053
+Battery Capacity,Combined - Mild Weather,0.8480,4.9327,28.2936,3829.3313,113.1672
+Acceleration 0 - 100 km/h,City - Cold Weather,-0.6873,-19.9960,500.6283,4458.9150,5.2686
+Acceleration 0 - 100 km/h,Highway - Cold Weather,-0.7139,-17.0227,381.4788,2785.0138,4.8977
+Acceleration 0 - 100 km/h,Combined - Cold Weather,-0.7061,-18.8438,441.4564,3567.0809,5.0081
+Acceleration 0 - 100 km/h,City - Mild Weather,-0.6949,-30.3330,741.4458,9838.7174,5.1640
+Acceleration 0 - 100 km/h,Highway - Mild Weather,-0.7166,-22.3846,491.9026,4739.9030,4.8580
+Acceleration 0 - 100 km/h,Combined - Mild Weather,-0.7090,-26.1927,599.7612,6779.4351,4.9670
+Top Speed,City - Cold Weather,0.6902,1.6693,47.7573,4425.8224,756.6039
+Top Speed,Highway - Cold Weather,0.7177,1.4228,-4.3614,2753.8401,700.6651
+Top Speed,Combined - Cold Weather,0.7084,1.5719,14.8939,3543.1486,719.7075
+Top Speed,City - Mild Weather,0.6838,2.4813,63.4769,10131.5223,769.3590
+Top Speed,Highway - Mild Weather,0.7158,1.8588,-13.3152,4751.7165,704.6097
+Top Speed,Combined - Mild Weather,0.7031,2.1595,11.3385,6892.6686,730.6280
+Gross Vehicle Weight (GVWR),City - Cold Weather,0.3167,0.0703,158.2672,7604.0876,154587.2997
+Gross Vehicle Weight (GVWR),Highway - Cold Weather,0.2820,0.0513,112.5120,5227.3522,158163.2830
+Gross Vehicle Weight (GVWR),Combined - Cold Weather,0.2941,0.0598,135.5945,6498.1626,156967.3595
+Gross Vehicle Weight (GVWR),City - Mild Weather,0.2407,0.0801,291.7831,17925.0677,161870.3358
+Gross Vehicle Weight (GVWR),Highway - Mild Weather,0.2513,0.0598,158.1398,9128.6702,160974.7370
+Gross Vehicle Weight (GVWR),Combined - Mild Weather,0.2469,0.0695,210.4969,12800.1059,161352.1005
